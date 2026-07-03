@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kixy - Jordan Shoes</title>
+    <!-- Tailwind CSS v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <style>
+        video.background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+        }
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6); /* کمی تاریک‌تر برای خوانایی بهتر متن‌ها */
+            z-index: -1;
+        }
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-black text-white antialiased">
+
+    <!-- ویدیو بک‌گراند و لایه تاریک‌کننده -->
+    <video class="background" autoplay muted loop playsinline>
+    <source src="./shoes/01f02c00bbff594726e7ef4bfa875287_720w.mp4" type="video/mp4">
+</video>
+    <div class="overlay"></div>
+
+    <!-- هدر و ناوبر -->
+    <nav class="border-b border-white/10 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 md:p-6">
+            <a href="#" class="flex items-center space-x-3">
+                <span class="self-center text-3xl font-extrabold tracking-wider uppercase text-white">kixy</span>
+            </a>
+            
+            <!-- دکمه همبرگری برای موبایل -->
+            <button data-collapse-toggle="navbar-search" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-white/10 focus:outline-none" aria-controls="navbar-search" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+                </svg>
+            </button>
+
+            <!-- منوهای اصلی -->
+            <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-search">
+                <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0">
+                    <li>
+                        <a href="#" class="block py-2 px-4 text-white rounded-full bg-white/10 md:bg-transparent md:hover:bg-white md:hover:text-black transition-all duration-300">Home</a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-2 px-4 text-white rounded-full bg-transparent md:hover:bg-white md:hover:text-black transition-all duration-300">About</a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-2 px-4 text-white rounded-full bg-transparent md:hover:bg-white md:hover:text-black transition-all duration-300">Services</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- آیکون‌های سبد خرید و پروفایل -->
+            <div class="flex items-center space-x-2 md:order-2">
+                <a href="#" class="p-2 text-white/80 hover:text-white transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"/></svg>
+                </a>
+                <a href="./login.html" class="p-2 text-white/80 hover:text-white transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-line
+
+join="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- عنوان اصلی صفحه -->
+    <header class="max-w-screen-xl mx-auto px-6 py-12 md:py-20 text-center md:text-left">
+        <h1 class="text-5xl md:text-8xl font-black tracking-tight uppercase bg-gradient-to-r from-white via-gray-300 to-gray-500 bg-clip-text text-transparent">
+            jordan shoes
+        </h1>
+    </header>
+
+    <!-- بخش فیلترها و دسته‌بندی‌ها (کاملاً ریسپانسیو) -->
+    <section class="max-w-screen-xl mx-auto px-6 mb-12">
+        <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between border-y border-white/10 py-6">
+            <div class="hidden md:block">
+                <button class="rounded-full px-6 py-3 border border-white/20 bg-transparent text-sm font-medium hover:bg-white hover:text-black transition duration-300">Show filters</button>
+            </div>
+
+            <!-- لینک‌های ناوبری وسط -->
+            <div class="flex flex-wrap items-center justify-center gap-2 text-sm text-gray-400">
+                <a href="./home.html">
+                    <button class="rounded-full px-4 py-2 hover:bg-white/10 hover:text-white transition duration-300">PERFUMES</button>
+                </a>
+                
+                <span>/</span>
+                <a href="./komaando.html">
+                    <button class="rounded-full px-4 py-2 bg-white text-black font-semibold">jordan shoes</button>
+                </a>
+            </div>
+
+            <div class="w-full md:w-auto text-center">
+                <button class="w-full md:w-auto rounded-full px-6 py-3 border border-white/20 bg-transparent text-sm font-medium hover:bg-white hover:text-black transition duration-300">Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- گرید محصولات (ریسپانسیو: موبایل تک ستون، تبلت ۲ ستون، دسکتاپ ۳ ستون) -->
+    <main class="max-w-screen-xl mx-auto px-6 pb-24">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- محصول ۱ -->
+            <div class="group w-full border border-white/10 rounded-2xl overflow-hidden bg-black/60 backdrop-blur-sm shadow-xl hover:border-white/30 transition-all duration-300">
+                <a href="#" class="block overflow-hidden bg-zinc-900/50">
+                    <img class="p-6 mx-auto h-64 object-contain group-hover:scale-105 transition duration-500" src="./shoes/22.jpg" alt="product image" /> </a>
+                <div class="p-6">
+                    <a href="#">
+                        <h5 class="text-xl font-bold tracking-tight text-white group-hover:text-gray-300 transition">TLAC010</h5>
+                    </a>
+                    <div class="flex items-center mt-3 mb-4">
+                        <div class="flex items-center space-x-1 text-yellow-400">
+                            <!-- ستاره‌ها -->
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 text-gray-600 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                        </div>
+                        <span class="bg-white/10 text-white text-xs font-semibold px-2.5 py-0.5 rounded-md ms-3">5.0</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-extrabold text-white">$900</span>
+                        <a href="#" class="py-2.5 px-5 text-sm font-medium text-black bg-white rounded-full hover:bg-gray-200 transition duration-300">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- محصول ۲ -->
+            <div class="group w-full border border-white/10 rounded-2xl overflow-hidden bg-black/60 backdrop-blur-sm shadow-xl hover:border-white/30 transition-all duration-300">
+                <a href="#" class="block overflow-hidden bg-zinc-900/50">
+                    <img class="p-6 mx-auto h-64 object-contain group-hover:scale-105 transition duration-500" src="./shoes/33.jpg" alt="product image" /> </a>
+                </a>
+                <div class="p-6">
+                    <a href="#">
+                        <h5 class="text-xl font-bold tracking-tight text-white group-hover:text-gray-300 transition">OLEVS</h5>
+                    </a>
+                    <div class="flex items-center mt-3 mb-4">
+                        <div class="flex items-center space-x-1 text-yellow-400">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 text-gray-600 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                        </div>
+                        <span class="bg-white/10 text-white text-xs font-semibold px-2.5 py-0.5 rounded-md ms-3">5.0</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-extrabold text-white">$1000</span>
+                        <a href="#" class="py-2.5 px-5 text-sm font-medium text-black bg-white rounded-full hover:bg-gray-200 transition duration-300">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- محصول ۳ -->
+            <div class="group w-full border border-white/10 rounded-2xl overflow-hidden bg-black/60 backdrop-blur-sm shadow-xl hover:border-white/30 transition-all duration-300">
+                <a href="#" class="block overflow-hidden bg-zinc-900/50">
+                    <img class="p-6 mx-auto h-64 object-contain group-hover:scale-105 transition duration-500" src="./shoes/katoni 1.jpg" alt="product image" /> </a>
+                </a>
+                <div class="p-6">
+                    <a href="#">
+                        <h5 class="text-xl font-bold tracking-tight text-white group-hover:text-gray-300 transition">ROLEX DATEJUST</h5>
+                    </a>
+                    <div class="flex items-center mt-3 mb-4">
+                        <div class="flex items-center space-x-1 text-yellow-400">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L1
+
+0 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            <svg class="w-4 h-4 text-gray-600 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                        </div>
+                        <span class="bg-white/10 text-white text-xs font-semibold px-2.5 py-0.5 rounded-md ms-3">5.0</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-extrabold text-white">$200,000</span>
+                        <a href="#" class="py-2.5 px-5 text-sm font-medium text-black bg-white rounded-full hover:bg-gray-200 transition duration-300">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
